@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Deepesh Siwach — Data Analyst with 2 years of experience in data analysis, business intelligence, dashboard development, and reporting. Pune, India." />
+  <title>Deepesh Siwach — Data Analyst &amp; Business Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll progress rail -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- Ambient cursor glow -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Deepesh Siwach home">
+        <span class="brand-mark">DS</span><span class="brand-dot">.</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#summary" data-nav="summary">Summary</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#project" data-nav="project">Project</a>
+        <a href="#education" data-nav="education">Education</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label" id="theme-label">Obsidian</span>
+        </button>
+        <a class="nav-cta" href="resume.pdf" download>Resume <span>↓</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas id="hero-constellation" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Architectural SVG background rings -->
+      <svg class="hero-rings" viewBox="0 0 900 900" fill="none" aria-hidden="true">
+        <circle cx="650" cy="360" r="240" stroke="url(#goldRing)" stroke-width="0.8" stroke-dasharray="4 8" />
+        <circle cx="650" cy="360" r="340" stroke="url(#goldRing)" stroke-width="0.6" opacity="0.55" />
+        <circle cx="650" cy="360" r="430" stroke="url(#goldRing)" stroke-width="0.5" stroke-dasharray="2 10" opacity="0.35" />
+        <defs>
+          <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#D4B475" stop-opacity="0.55" />
+            <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.08" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="container hero-inner">
+        <div class="hero-kicker reveal">
+          <span class="kicker-status"><span class="pulse-dot"></span> DATA ANALYST · COGNIZANT</span>
+          <span class="kicker-sep"></span>
+          <span class="kicker-loc">PUNE, INDIA</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">BUSINESS INTELLIGENCE · DASHBOARDING · ETL · REPORTING</p>
+            <h1 class="reveal">
+              Deepesh<br />
+              <em>Siwach.</em>
+            </h1>
+            <p class="hero-intro reveal">
+              Results-oriented Data Analyst with <strong>2 years of experience</strong> transforming raw data into actionable insights through Power BI, SQL, Python, Excel, DAX, and ETL.
+            </p>
+
+            <div class="hero-metrics reveal">
+              <div class="metric-pill">
+                <span class="metric-val">2 Yrs</span>
+                <span class="metric-lbl">Experience</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">Cognizant</span>
+                <span class="metric-lbl">July 2025 – Present</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">B.Tech AI &amp; ML</span>
+                <span class="metric-lbl">2024 · 74%</span>
+              </div>
+            </div>
+
+            <div class="hero-actions reveal">
+              <a class="button button-gold" href="#project">
+                <span>Explore Project</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M5 15L15 5M15 5H7M15 5V13" />
+                </svg>
+              </a>
+              <a class="button button-ghost" href="resume.pdf" download>
+                <span>Download Resume PDF</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-contact-strip reveal">
+              <a href="tel:+918742960084" class="contact-chip">+91 8742960084</a>
+              <span class="chip-dot">·</span>
+              <a href="mailto:deepesh.siwach@gmail.com" class="contact-chip">deepesh.siwach@gmail.com</a>
+              <span class="chip-dot">·</span>
+              <span class="contact-chip static">Pune</span>
+            </div>
+          </div>
+
+          <div class="portrait-wrap reveal">
+            <div class="portrait-card">
+              <div class="portrait-corner tl" aria-hidden="true"></div>
+              <div class="portrait-corner tr" aria-hidden="true"></div>
+              <div class="portrait-corner bl" aria-hidden="true"></div>
+              <div class="portrait-corner br" aria-hidden="true"></div>
+
+              <div class="portrait-frame">
+                <img src="assets/deepesh.webp" alt="Portrait of Deepesh Siwach" />
+              </div>
+
+              <div class="portrait-hud">
+                <div class="hud-left">
+                  <span class="hud-kicker">PROFILE // 01</span>
+                  <strong>Deepesh Siwach</strong>
+                </div>
+                <div class="hud-right">
+                  <span class="hud-badge">POWER BI · SQL · PYTHON</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="portrait-orbit-badge" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="orbit-svg">
+                <defs>
+                  <path id="circlePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                </defs>
+                <text fill="currentColor" font-size="9.5" letter-spacing="3.1" font-family="JetBrains Mono, monospace">
+                  <textPath href="#circlePath">DATA ANALYTICS • BI • ETL • DAX • </textPath>
+                </text>
+              </svg>
+              <span class="orbit-center">DS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom reveal">
+          <span>00 / EXECUTIVE PORTFOLIO</span>
+          <a href="#summary" class="scroll-cue">
+            <span>SCROLL TO EXPLORE</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 5v14m0 0l-5-5m5 5l5-5" />
+            </svg>
+          </a>
+          <span>PUNE · DATA &amp; BI</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · Professional Summary & Interactive Data Architecture -->
+    <section id="summary" class="summary-section section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">01 — PROFESSIONAL SUMMARY</span>
+          <span class="section-small">Data Analysis · Business Intelligence · Reporting</span>
+        </div>
+
+        <div class="summary-grid">
+          <div class="summary-copy reveal">
+            <h2>Turning raw data into <em>actionable</em> decisions.</h2>
+            <p class="summary-lead">
+              Results-oriented Data Analyst with 2 years of experience in data analysis, business intelligence, dashboard development, and reporting. Skilled in Power BI, SQL, Python, Excel, DAX, and ETL for transforming raw data into actionable insights.
+            </p>
+            <p class="summary-sub">
+              Experienced in data profiling, cleansing, KPI reporting, and developing interactive dashboards to support data-driven business decisions.
+            </p>
+
+            <div class="summary-pillars">
+              <div class="pillar-item">
+                <span class="pillar-num">01</span>
+                <div>
+                  <strong>Data Profiling &amp; Cleansing</strong>
+                  <p>Validation, quality checks, and multi-source transformation.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">02</span>
+                <div>
+                  <strong>Interactive BI &amp; KPI Reporting</strong>
+                  <p>Power BI, DAX, and Excel dashboards for stakeholders.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">03</span>
+                <div>
+                  <strong>Workflow Automation &amp; SQL</strong>
+                  <p>Optimized SQL queries and automated reporting pipelines.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive SVG Data Pipeline Architecture -->
+          <div class="architecture-panel reveal">
+            <div class="panel-header">
+              <span class="panel-tag">INTERACTIVE BI PIPELINE</span>
+              <span class="panel-hint">Click any stage to inspect</span>
+            </div>
+
+            <svg class="pipeline-svg" viewBox="0 0 560 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="End-to-end data analytics and reporting workflow diagram">
+              <defs>
+                <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#D4B475" stop-opacity="0.2" />
+                  <stop offset="50%" stop-color="#D4B475" stop-opacity="0.95" />
+                  <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.85" />
+                </linearGradient>
+                <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                </filter>
+              </defs>
+
+              <!-- Subtle grid backdrop -->
+              <g opacity="0.14" stroke="#D4B475" stroke-width="0.5">
+                <line x1="0" y1="72" x2="560" y2="72" />
+                <line x1="0" y1="144" x2="560" y2="144" />
+                <line x1="0" y1="216" x2="560" y2="216" />
+                <line x1="0" y1="288" x2="560" y2="288" />
+                <line x1="140" y1="0" x2="140" y2="360" />
+                <line x1="280" y1="0" x2="280" y2="360" />
+                <line x1="420" y1="0" x2="420" y2="360" />
+              </g>
+
+              <!-- Connecting Bezier Flow Paths -->
+              <path id="path-1" class="flow-path" d="M 150 94 C 210 94, 210 180, 225 180" stroke="url(#flowGrad)" stroke-width="1.6" />
+              <path id="path-2" class="flow-path" d="M 150 266 C 210 266, 210 180, 225 180" stroke="url(#flowGrad)" stroke-width="1.6" />
+              <path id="path-3" class="flow-path" d="M 335 180 L 405 94" stroke="url(#flowGrad)" stroke-width="1.6" />
+              <path id="path-4" class="flow-path" d="M 335 180 L 405 266" stroke="url(#flowGrad)" stroke-width="1.6" />
+
+              <!-- Animated Data Pulses -->
+              <circle r="3.5" fill="#D4B475" filter="url(#softGlow)">
+                <animateMotion dur="3.2s" repeatCount="indefinite" path="M 150 94 C 210 94, 210 180, 225 180" />
+              </circle>
+              <circle r="3.5" fill="#5EEAD4" filter="url(#softGlow)">
+                <animateMotion dur="3.6s" repeatCount="indefinite" path="M 150 266 C 210 266, 210 180, 225 180" />
+              </circle>
+              <circle r="3.5" fill="#D4B475" filter="url(#softGlow)">
+                <animateMotion dur="2.8s" repeatCount="indefinite" path="M 335 180 L 405 94" />
+              </circle>
+              <circle r="3.5" fill="#5EEAD4" filter="url(#softGlow)">
+                <animateMotion dur="3.1s" repeatCount="indefinite" path="M 335 180 L 405 266" />
+              </circle>
+
+              <!-- Node 1: Extract -->
+              <g class="pipeline-node active" data-stage="extract" tabindex="0">
+                <rect x="24" y="56" width="128" height="76" rx="10" class="node-box" />
+                <text x="38" y="80" class="node-kicker">01 · EXTRACT</text>
+                <text x="38" y="102" class="node-title">SQL &amp; Sources</text>
+                <text x="38" y="119" class="node-sub">Query Optimization</text>
+              </g>
+
+              <!-- Node 2: Profile -->
+              <g class="pipeline-node" data-stage="profile" tabindex="0">
+                <rect x="24" y="228" width="128" height="76" rx="10" class="node-box" />
+                <text x="38" y="252" class="node-kicker">02 · CLEANSE</text>
+                <text x="38" y="274" class="node-title">Data Profiling</text>
+                <text x="38" y="291" class="node-sub">Validation &amp; QA</text>
+              </g>
+
+              <!-- Node 3: Center Hub (ETL) -->
+              <g class="pipeline-node" data-stage="etl" tabindex="0">
+                <rect x="216" y="132" width="128" height="96" rx="12" class="node-box node-hub" />
+                <text x="280" y="160" text-anchor="middle" class="node-kicker">03 · ETL ENGINE</text>
+                <text x="280" y="185" text-anchor="middle" class="node-title">Transform</text>
+                <text x="280" y="205" text-anchor="middle" class="node-sub">Python · Power Query</text>
+              </g>
+
+              <!-- Node 4: Visualize -->
+              <g class="pipeline-node" data-stage="visualize" tabindex="0">
+                <rect x="406" y="56" width="130" height="76" rx="10" class="node-box" />
+                <text x="420" y="80" class="node-kicker">04 · BI &amp; DAX</text>
+                <text x="420" y="102" class="node-title">Power BI &amp; Excel</text>
+                <text x="420" y="119" class="node-sub">Interactive KPIs</text>
+              </g>
+
+              <!-- Node 5: Automate -->
+              <g class="pipeline-node" data-stage="automate" tabindex="0">
+                <rect x="406" y="228" width="130" height="76" rx="10" class="node-box" />
+                <text x="420" y="252" class="node-kicker">05 · OUTCOME</text>
+                <text x="420" y="274" class="node-title">Automation</text>
+                <text x="420" y="291" class="node-sub">Actionable Insights</text>
+              </g>
+            </svg>
+
+            <div class="stage-readout" id="stage-readout">
+              <span class="readout-badge" id="readout-badge">01 · EXTRACT</span>
+              <p id="readout-text">Extracting, validating, and optimizing SQL queries across multiple data sources to establish clean analytical datasets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Technical Skills -->
+    <section id="skills" class="skills-section section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">02 — TECHNICAL SKILLS</span>
+          <span class="section-small">Core Stack &amp; Analytical Capabilities</span>
+        </div>
+
+        <div class="skills-layout">
+          <!-- Left: Orbital SVG Skill Architecture + Filter -->
+          <div class="skills-visual-col reveal">
+            <div class="skills-header-copy">
+              <h2>Precision <em>technical</em> stack.</h2>
+              <p>Structured across the five core capabilities of my resume: programming, visualization, data analysis, ETL, and reporting tools.</p>
+            </div>
+
+            <div class="orbital-card">
+              <svg class="skill-radar-svg" viewBox="0 0 380 380" fill="none" role="img" aria-label="Technical skills capability chart">
+                <defs>
+                  <radialGradient id="radarCore" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#D4B475" stop-opacity="0.35" />
+                    <stop offset="100%" stop-color="#D4B475" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <circle cx="190" cy="190" r="150" fill="url(#radarCore)" opacity="0.4" />
+
+                <!-- Pentagon Rings -->
+                <polygon points="190,46 327,146 275,307 105,307 53,146" stroke="currentColor" stroke-opacity="0.16" stroke-width="1" />
+                <polygon points="190,82 293,157 254,278 126,278 87,157" stroke="currentColor" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 4" />
+                <polygon points="190,118 259,168 232,248 148,248 121,168" stroke="currentColor" stroke-opacity="0.12" stroke-width="1" />
+
+                <!-- Axes -->
+                <line x1="190" y1="190" x2="190" y2="46" stroke="currentColor" stroke-opacity="0.15" />
+                <line x1="190" y1="190" x2="327" y2="146" stroke="currentColor" stroke-opacity="0.15" />
+                <line x1="190" y1="190" x2="275" y2="307" stroke="currentColor" stroke-opacity="0.15" />
+                <line x1="190" y1="190" x2="105" y2="307" stroke="currentColor" stroke-opacity="0.15" />
+                <line x1="190" y1="190" x2="53" y2="146" stroke="currentColor" stroke-opacity="0.15" />
+
+                <!-- Capability Polygon -->
+                <polygon points="190,58 314,150 265,294 114,294 68,152" fill="#D4B475" fill-opacity="0.16" stroke="#D4B475" stroke-width="1.8" />
+
+                <!-- Vertex Dots -->
+                <circle cx="190" cy="58" r="5" fill="#D4B475" />
+                <circle cx="314" cy="150" r="5" fill="#5EEAD4" />
+                <circle cx="265" cy="294" r="5" fill="#D4B475" />
+                <circle cx="114" cy="294" r="5" fill="#5EEAD4" />
+                <circle cx="68" cy="152" r="5" fill="#D4B475" />
+
+                <!-- Labels -->
+                <text x="190" y="28" text-anchor="middle" class="radar-lbl">PROGRAMMING</text>
+                <text x="342" y="140" text-anchor="middle" class="radar-lbl">VISUALIZATION</text>
+                <text x="292" y="335" text-anchor="middle" class="radar-lbl">DATA ANALYSIS</text>
+                <text x="88" y="335" text-anchor="middle" class="radar-lbl">ETL</text>
+                <text x="38" y="140" text-anchor="middle" class="radar-lbl">TOOLS</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Filterable Skill Matrix -->
+          <div class="skills-matrix-col reveal">
+            <div class="skill-filters" role="tablist" aria-label="Filter technical skills">
+              <button class="filter-btn active" data-filter="all" type="button">All Categories</button>
+              <button class="filter-btn" data-filter="programming" type="button">Programming</button>
+              <button class="filter-btn" data-filter="visualization" type="button">Visualization</button>
+              <button class="filter-btn" data-filter="analysis" type="button">Data Analysis</button>
+              <button class="filter-btn" data-filter="etl" type="button">ETL</button>
+              <button class="filter-btn" data-filter="tools" type="button">Tools</button>
+            </div>
+
+            <div class="skill-cards" id="skill-cards">
+              <article class="skill-card" data-category="programming">
+                <div class="skill-card-head">
+                  <span class="skill-idx">01</span>
+                  <span class="skill-cat">PROGRAMMING</span>
+                </div>
+                <h3>SQL &amp; Python</h3>
+                <div class="skill-pills">
+                  <span>SQL</span>
+                  <span>Python</span>
+                </div>
+              </article>
+
+              <article class="skill-card" data-category="visualization">
+                <div class="skill-card-head">
+                  <span class="skill-idx">02</span>
+                  <span class="skill-cat">VISUALIZATION</span>
+                </div>
+                <h3>Power BI &amp; DAX</h3>
+                <div class="skill-pills">
+                  <span>Power BI</span>
+                  <span>DAX</span>
+                </div>
+              </article>
+
+              <article class="skill-card" data-category="analysis">
+                <div class="skill-card-head">
+                  <span class="skill-idx">03</span>
+                  <span class="skill-cat">DATA ANALYSIS</span>
+                </div>
+                <h3>Analysis, Cleansing &amp; Profiling</h3>
+                <div class="skill-pills">
+                  <span>Microsoft Excel</span>
+                  <span>Data Cleaning</span>
+                  <span>Data Profiling</span>
+                </div>
+              </article>
+
+              <article class="skill-card" data-category="etl">
+                <div class="skill-card-head">
+                  <span class="skill-idx">04</span>
+                  <span class="skill-cat">ETL</span>
+                </div>
+                <h3>Data Extraction, Transformation &amp; Loading</h3>
+                <div class="skill-pills">
+                  <span>Data Extraction</span>
+                  <span>Transformation</span>
+                  <span>Loading</span>
+                </div>
+              </article>
+
+              <article class="skill-card" data-category="tools">
+                <div class="skill-card-head">
+                  <span class="skill-idx">05</span>
+                  <span class="skill-cat">TOOLS</span>
+                </div>
+                <h3>Power Query &amp; GenA</h3>
+                <div class="skill-pills">
+                  <span>Power Query</span>
+                  <span>GenA</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Professional Experience -->
+    <section id="experience" class="experience-section section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">03 — PROFESSIONAL EXPERIENCE</span>
+          <span class="section-small">2 Years of Industry Experience</span>
+        </div>
+
+        <div class="experience-head reveal">
+          <h2>Career <em>trajectory.</em></h2>
+          <p>From industrial production analytics in Gurgaon to enterprise business intelligence and reporting at Cognizant.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-rail" aria-hidden="true"><span id="timeline-fill"></span></div>
+
+          <!-- Role 1: Cognizant -->
+          <article class="timeline-item reveal">
+            <div class="timeline-aside">
+              <span class="timeline-status"><i class="status-live"></i> CURRENT ROLE</span>
+              <time class="timeline-date">July 2025 – Present</time>
+              <span class="timeline-org">Cognizant , Pune</span>
+            </div>
+
+            <div class="timeline-node" aria-hidden="true"><span></span></div>
+
+            <div class="timeline-card">
+              <div class="timeline-card-top">
+                <div>
+                  <h3>Data Analyst</h3>
+                  <p class="role-company">Cognizant · Pune</p>
+                </div>
+                <div class="role-tags">
+                  <span>SQL</span>
+                  <span>Excel</span>
+                  <span>Power BI</span>
+                </div>
+              </div>
+
+              <p class="resp-heading">Roles &amp; Responsibilities</p>
+              <ul class="resp-list">
+                <li>Extracted, cleaned, and analyzed data using SQL, Excel, and Power BI.</li>
+                <li>Developed interactive dashboards and KPI reports for business stakeholders.</li>
+                <li>Automated reporting workflows to improve operational efficiency.</li>
+                <li>Performed data profiling, validation, and quality checks.</li>
+                <li>Optimized SQL queries and delivered actionable business insights.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 2: Afflatus International -->
+          <article class="timeline-item reveal">
+            <div class="timeline-aside">
+              <span class="timeline-status muted">PRIOR ROLE</span>
+              <time class="timeline-date">November 2024 – July 2025</time>
+              <span class="timeline-org">Afflatus International, Gurugram</span>
+            </div>
+
+            <div class="timeline-node" aria-hidden="true"><span></span></div>
+
+            <div class="timeline-card">
+              <div class="timeline-card-top">
+                <div>
+                  <h3>Industrial Engineer</h3>
+                  <p class="role-company">Afflatus International · Gurugram</p>
+                </div>
+                <div class="role-tags">
+                  <span>Power BI</span>
+                  <span>Excel</span>
+                  <span>KPI Reporting</span>
+                </div>
+              </div>
+
+              <p class="resp-heading">Roles &amp; Responsibilities</p>
+              <ul class="resp-list">
+                <li>Analyzed production data to improve operational efficiency.</li>
+                <li>Developed Power BI and Excel dashboards for KPI reporting.</li>
+                <li>Automated reports and monitored production performance.</li>
+                <li>Identified process improvement opportunities using data analysis.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · Project Experience (Only Project 1 from Resume) -->
+    <section id="project" class="project-section section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">04 — PROJECT EXPERIENCE</span>
+          <span class="section-small">Cognizant · Sales Analytics</span>
+        </div>
+
+        <div class="project-showcase reveal">
+          <!-- Top Meta Bar -->
+          <div class="project-banner">
+            <div>
+              <span class="project-kicker">PROJECT 01 · COGNIZANT</span>
+              <h2>Sales Performance <em>Analytics Dashboard</em></h2>
+            </div>
+            <div class="project-meta-pills">
+              <div class="meta-box">
+                <span>DOMAIN</span>
+                <strong>Sales Analytics</strong>
+              </div>
+              <div class="meta-box">
+                <span>ENVIRONMENT</span>
+                <strong>Power BI · SQL · Excel · Python</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Analytical Graphic Console -->
+          <div class="analytics-console">
+            <div class="console-topbar">
+              <div class="console-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="console-tabs" role="tablist" aria-label="Project analytical views">
+                <button class="console-tab active" data-view="dashboard" type="button" role="tab" aria-selected="true">
+                  01 · KPI Dashboard (Power BI)
+                </button>
+                <button class="console-tab" data-view="sql" type="button" role="tab" aria-selected="false">
+                  02 · SQL Extraction &amp; Validation
+                </button>
+                <button class="console-tab" data-view="etl" type="button" role="tab" aria-selected="false">
+                  03 · Automated ETL Workflow
+                </button>
+              </div>
+              <span class="console-env">SALES ANALYTICS</span>
+            </div>
+
+            <!-- View 1: KPI Dashboard SVG -->
+            <div class="console-view active" id="view-dashboard">
+              <div class="dash-grid">
+                <div class="dash-main-chart">
+                  <div class="chart-header">
+                    <div>
+                      <span class="chart-kicker">SALES KPI &amp; TREND TRACKING</span>
+                      <h4>Multi-Source Performance Trajectory</h4>
+                    </div>
+                    <div class="chart-legend">
+                      <span><i class="leg-gold"></i> Sales Trend</span>
+                      <span><i class="leg-teal"></i> KPI Target Alignment</span>
+                    </div>
+                  </div>
+
+                  <svg class="trend-svg" viewBox="0 0 640 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sales performance trend and KPI analytics chart">
+                    <defs>
+                      <linearGradient id="areaGold" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#D4B475" stop-opacity="0.38" />
+                        <stop offset="100%" stop-color="#D4B475" stop-opacity="0.0" />
+                      </linearGradient>
+                      <linearGradient id="lineTeal" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.5" />
+                        <stop offset="100%" stop-color="#5EEAD4" stop-opacity="1" />
+                      </linearGradient>
+                    </defs>
+
+                    <!-- Grid lines -->
+                    <g stroke="currentColor" stroke-opacity="0.09" stroke-width="1">
+                      <line x1="20" y1="36" x2="620" y2="36" />
+                      <line x1="20" y1="84" x2="620" y2="84" />
+                      <line x1="20" y1="132" x2="620" y2="132" />
+                      <line x1="20" y1="180" x2="620" y2="180" />
+                    </g>
+
+                    <!-- Subtle background columns -->
+                    <g fill="#D4B475" fill-opacity="0.10">
+                      <rect x="44" y="142" width="22" height="58" rx="3" />
+                      <rect x="114" y="126" width="22" height="74" rx="3" />
+                      <rect x="184" y="134" width="22" height="66" rx="3" />
+                      <rect x="254" y="102" width="22" height="98" rx="3" />
+                      <rect x="324" y="114" width="22" height="86" rx="3" />
+                      <rect x="394" y="76" width="22" height="124" rx="3" />
+                      <rect x="464" y="64" width="22" height="136" rx="3" />
+                      <rect x="534" y="42" width="22" height="158" rx="3" />
+                    </g>
+
+                    <!-- Area under curve -->
+                    <path d="M55 152 C 105 148, 130 116, 195 124 C 255 130, 275 86, 335 96 C 395 106, 420 62, 475 56 C 520 51, 545 36, 595 28 L 595 200 L 55 200 Z" fill="url(#areaGold)" />
+
+                    <!-- Secondary KPI alignment dashed curve -->
+                    <path d="M55 166 C 125 156, 175 138, 265 122 C 355 106, 455 86, 595 62" stroke="url(#lineTeal)" stroke-width="1.6" stroke-dasharray="5 5" />
+
+                    <!-- Primary Sales Trend Smooth Curve -->
+                    <path class="draw-line" d="M55 152 C 105 148, 130 116, 195 124 C 255 130, 275 86, 335 96 C 395 106, 420 62, 475 56 C 520 51, 545 36, 595 28" stroke="#D4B475" stroke-width="2.5" stroke-linecap="round" />
+
+                    <!-- Data nodes -->
+                    <circle cx="55" cy="152" r="4.5" fill="#0B0E14" stroke="#D4B475" stroke-width="2" />
+                    <circle cx="195" cy="124" r="4.5" fill="#0B0E14" stroke="#D4B475" stroke-width="2" />
+                    <circle cx="335" cy="96" r="4.5" fill="#0B0E14" stroke="#D4B475" stroke-width="2" />
+                    <circle cx="475" cy="56" r="4.5" fill="#0B0E14" stroke="#D4B475" stroke-width="2" />
+                    <circle cx="595" cy="28" r="5.5" fill="#5EEAD4" stroke="#0B0E14" stroke-width="2" />
+
+                    <!-- Stage labels -->
+                    <text x="55" y="224" text-anchor="middle" class="axis-lbl">COLLECT</text>
+                    <text x="195" y="224" text-anchor="middle" class="axis-lbl">CLEAN</text>
+                    <text x="335" y="224" text-anchor="middle" class="axis-lbl">VALIDATE</text>
+                    <text x="475" y="224" text-anchor="middle" class="axis-lbl">KPI VIEW</text>
+                    <text x="595" y="224" text-anchor="middle" class="axis-lbl">GROWTH</text>
+                  </svg>
+                </div>
+
+                <div class="dash-side-panel">
+                  <div class="donut-card">
+                    <span class="chart-kicker">STACK COVERAGE</span>
+                    <svg class="donut-svg" viewBox="0 0 140 140" aria-hidden="true">
+                      <circle cx="70" cy="70" r="52" stroke="currentColor" stroke-opacity="0.1" stroke-width="12" fill="none" />
+                      <circle cx="70" cy="70" r="52" stroke="#D4B475" stroke-width="12" fill="none" stroke-dasharray="130 327" stroke-dashoffset="0" transform="rotate(-90 70 70)" />
+                      <circle cx="70" cy="70" r="52" stroke="#5EEAD4" stroke-width="12" fill="none" stroke-dasharray="95 327" stroke-dashoffset="-136" transform="rotate(-90 70 70)" />
+                      <circle cx="70" cy="70" r="52" stroke="#9AA3B2" stroke-width="12" fill="none" stroke-dasharray="88 327" stroke-dashoffset="-237" transform="rotate(-90 70 70)" />
+                      <text x="70" y="67" text-anchor="middle" class="donut-center-top">4 CORE</text>
+                      <text x="70" y="83" text-anchor="middle" class="donut-center-sub">TOOLS</text>
+                    </svg>
+                    <div class="donut-legend">
+                      <span><i style="background:#D4B475"></i> Power BI</span>
+                      <span><i style="background:#5EEAD4"></i> SQL &amp; Python</span>
+                      <span><i style="background:#9AA3B2"></i> Microsoft Excel</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- View 2: SQL Extraction & Validation -->
+            <div class="console-view" id="view-sql">
+              <div class="sql-panel">
+                <div class="sql-code-card">
+                  <div class="sql-card-head">
+                    <span>VALIDATION &amp; EXTRACTION WORKFLOW</span>
+                    <span class="sql-badge">SQL · DATA PROFILING</span>
+                  </div>
+                  <pre class="sql-pre"><code><span class="kw">WITH</span> validated_sales <span class="kw">AS</span> (
+  <span class="kw">SELECT</span>
+    source_id,
+    sales_date,
+    region_key,
+    kpi_metric
+  <span class="kw">FROM</span> multi_source_sales
+  <span class="kw">WHERE</span> record_status <span class="op">=</span> <span class="str">'VALIDATED'</span>
+    <span class="kw">AND</span> kpi_metric <span class="kw">IS NOT NULL</span>
+)
+<span class="kw">SELECT</span>
+  region_key,
+  <span class="fn">COUNT</span>(<span class="op">*</span>) <span class="kw">AS</span> validated_records
+<span class="kw">FROM</span> validated_sales
+<span class="kw">GROUP BY</span> region_key;</code></pre>
+                </div>
+                <div class="sql-checks">
+                  <div class="check-row">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Multi-Source Extraction</strong>
+                      <p>Wrote SQL queries to extract and validate sales data across sources.</p>
+                    </div>
+                  </div>
+                  <div class="check-row">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Data Profiling &amp; Cleansing</strong>
+                      <p>Collected, cleaned, and transformed sales records for consistency.</p>
+                    </div>
+                  </div>
+                  <div class="check-row">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Stakeholder-Ready Output</strong>
+                      <p>Prepared validated views feeding interactive Power BI KPI dashboards.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- View 3: Automated ETL Workflow -->
+            <div class="console-view" id="view-etl">
+              <div class="etl-board">
+                <svg class="etl-svg" viewBox="0 0 760 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Automated reporting and ETL pipeline">
+                  <path d="M175 110 L 235 110" stroke="#D4B475" stroke-width="1.8" stroke-dasharray="4 4" />
+                  <path d="M395 110 L 455 110" stroke="#5EEAD4" stroke-width="1.8" stroke-dasharray="4 4" />
+                  <path d="M585 110 L 630 110" stroke="#D4B475" stroke-width="1.8" stroke-dasharray="4 4" />
+
+                  <g>
+                    <rect x="20" y="54" width="155" height="112" rx="12" class="etl-box" />
+                    <text x="38" y="84" class="node-kicker">STEP 01</text>
+                    <text x="38" y="108" class="node-title">Multi-Source</text>
+                    <text x="38" y="128" class="node-sub">Collect Sales Data</text>
+                    <text x="38" y="148" class="node-sub">SQL · Excel</text>
+                  </g>
+
+                  <g>
+                    <rect x="235" y="54" width="160" height="112" rx="12" class="etl-box" />
+                    <text x="253" y="84" class="node-kicker">STEP 02</text>
+                    <text x="253" y="108" class="node-title">Clean &amp; Transform</text>
+                    <text x="253" y="128" class="node-sub">Standardize &amp; Validate</text>
+                    <text x="253" y="148" class="node-sub">Python · Power Query</text>
+                  </g>
+
+                  <g>
+                    <rect x="455" y="54" width="130" height="112" rx="12" class="etl-box etl-highlight" />
+                    <text x="473" y="84" class="node-kicker">STEP 03</text>
+                    <text x="473" y="108" class="node-title">Automate</text>
+                    <text x="473" y="128" class="node-sub">Reduce Manual</text>
+                    <text x="473" y="148" class="node-sub">Reporting Effort</text>
+                  </g>
+
+                  <g>
+                    <rect x="630" y="54" width="110" height="112" rx="12" class="etl-box" />
+                    <text x="646" y="84" class="node-kicker">STEP 04</text>
+                    <text x="646" y="108" class="node-title">Insights</text>
+                    <text x="646" y="128" class="node-sub">Sales Growth</text>
+                    <text x="646" y="148" class="node-sub">Power BI</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Responsibilities Grid (All 6 exact bullets from resume) -->
+          <div class="project-responsibilities">
+            <div class="resp-header">
+              <span>ROLES &amp; RESPONSIBILITIES</span>
+              <span>6 KEY DELIVERABLES</span>
+            </div>
+            <div class="resp-cards">
+              <div class="resp-card">
+                <span>01</span>
+                <p>Collected, cleaned, and transformed sales data from multiple sources.</p>
+              </div>
+              <div class="resp-card">
+                <span>02</span>
+                <p>Developed interactive Power BI dashboards to track sales KPIs and business performance.</p>
+              </div>
+              <div class="resp-card">
+                <span>03</span>
+                <p>Wrote SQL queries to extract and validate sales data.</p>
+              </div>
+              <div class="resp-card">
+                <span>04</span>
+                <p>Automated reporting workflows to reduce manual effort.</p>
+              </div>
+              <div class="resp-card">
+                <span>05</span>
+                <p>Analyzed sales trends and identified opportunities for business growth.</p>
+              </div>
+              <div class="resp-card">
+                <span>06</span>
+                <p>Presented actionable insights to stakeholders through dashboards and reports.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Education (All 3 exact entries from Resume) -->
+    <section id="education" class="education-section section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">05 — EDUCATION</span>
+          <span class="section-small">Academic Foundation</span>
+        </div>
+
+        <div class="education-head reveal">
+          <h2>Academic <em>foundation.</em></h2>
+          <p>Computer Science &amp; Engineering with specialization in AI &amp; ML, preceded by Non-Medical senior secondary and secondary schooling.</p>
+        </div>
+
+        <div class="education-grid">
+          <!-- B.Tech -->
+          <article class="edu-card edu-featured reveal">
+            <div class="edu-top">
+              <span class="edu-year">2024</span>
+              <span class="edu-badge">HIGHER EDUCATION</span>
+            </div>
+            <h3>B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</h3>
+            <p class="edu-school">Dronacharya College of Engineering</p>
+            <div class="edu-ring-wrap">
+              <svg class="score-ring" viewBox="0 0 88 88" data-percent="74" aria-label="74 percent">
+                <circle class="ring-bg" cx="44" cy="44" r="36" />
+                <circle class="ring-progress" cx="44" cy="44" r="36" />
+              </svg>
+              <div class="ring-text">
+                <strong>74%</strong>
+                <span>SCORE</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Senior Secondary -->
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <span class="edu-year">2019</span>
+              <span class="edu-badge">XII · NON-MEDICAL</span>
+            </div>
+            <h3>Senior Secondary (Non-Medical)</h3>
+            <p class="edu-school">Suraj School</p>
+            <div class="edu-ring-wrap">
+              <svg class="score-ring" viewBox="0 0 88 88" data-percent="70" aria-label="70 percent">
+                <circle class="ring-bg" cx="44" cy="44" r="36" />
+                <circle class="ring-progress" cx="44" cy="44" r="36" />
+              </svg>
+              <div class="ring-text">
+                <strong>70%</strong>
+                <span>SCORE</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Secondary School -->
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <span class="edu-year">2017</span>
+              <span class="edu-badge">X · SECONDARY</span>
+            </div>
+            <h3>Secondary School</h3>
+            <p class="edu-school">Sidheshwar Public School</p>
+            <div class="edu-ring-wrap">
+              <svg class="score-ring" viewBox="0 0 88 88" data-percent="71" aria-label="71 percent">
+                <circle class="ring-bg" cx="44" cy="44" r="36" />
+                <circle class="ring-progress" cx="44" cy="44" r="36" />
+              </svg>
+              <div class="ring-text">
+                <strong>71%</strong>
+                <span>SCORE</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · Contact -->
+    <section id="contact" class="contact-section section-pad">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <span class="section-index">06 — CONTACT</span>
+          <h2>Let’s connect &amp; <em>collaborate.</em></h2>
+          <p class="contact-sub">Available for Data Analyst, Business Intelligence, and Reporting conversations from Pune, India.</p>
+
+          <div class="contact-grid">
+            <div class="contact-item">
+              <span class="contact-lbl">EMAIL</span>
+              <a class="contact-val" href="mailto:deepesh.siwach@gmail.com">deepesh.siwach@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="deepesh.siwach@gmail.com">Copy email</button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-lbl">PHONE</span>
+              <a class="contact-val" href="tel:+918742960084">+91 8742960084</a>
+              <button class="copy-btn" type="button" data-copy="+91 8742960084">Copy number</button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-lbl">LOCATION</span>
+              <span class="contact-val static">GURUGAM, India</span>
+              <a class="copy-btn link" href="resume.pdf" download>Download Resume ↓</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <a class="brand" href="#top"><span class="brand-mark">DS</span><span class="brand-dot">.</span></a>
+    <span class="footer-note">DEEPESH SIWACH · DATA ANALYST · GURUGRAM</span>
+    <span class="footer-copy">© <span id="year">2026</span> DEEPESH SIWACH</span>
+    <a class="back-top" href="#top">BACK TO TOP ↑</a>
+  </footer>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
